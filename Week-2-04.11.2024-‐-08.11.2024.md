@@ -4,3 +4,5 @@
 * Connected the raspberry Pis to the computers and the wifi router
 * Prepared the programming environment
 * Did researched about the web interfaces
+![](https://github.com/nati2611/PDaI-Group7/blob/main/images/20241106_RaspberryPi.jpg)
+![](https://github.com/nati2611/PDaI-Group7/blob/main/images/20241106_Setup.jpeg)
