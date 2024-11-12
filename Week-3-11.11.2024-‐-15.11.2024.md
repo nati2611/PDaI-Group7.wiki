@@ -6,7 +6,7 @@ We split the tasks accordingly:
 
 ----------------------------------------
 * Connection:
-Used the application XCTU for the Xbee, a stable connection of 7mb could be created between the two raspberry pi
+Used the application XCTU for the Xbee, a stable connection of 7kbps could be created between the two raspberry pi
 <img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241112_Xbee.jpg" alt="xbee" width="300"/>
 
 * Huffman:
