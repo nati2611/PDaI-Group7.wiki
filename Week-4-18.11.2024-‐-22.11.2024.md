@@ -28,5 +28,8 @@ Now the input field for the chat also has input validation. Because we only cons
 
 * Clocking in Raspberry Pi
 
-For the handshake a clock is needed to recognise the handshake. For this two LED are used. One for the tact of the clock and one for the handshake. We also tried to use the internal clock of the Raspberry Pis but this caused some chaos and a needed a rebot. After a lot of wires and tries the two devices should be connected with each other through cable.
+Today I made an update to the program to have check connectivity with self made wired connection on the breadboard which is going to be a platform for future messaging feature. 
+The code establishes secure, synchronized, two-way communication between two Raspberry Pis: Raspberry 1 (receiver) and Raspberry 2 (sender). Raspberry 2 generates a clock signal on a GPIO pin, toggling it between HIGH and LOW at regular intervals (wait) using a separate thread. This clock ensures that both devices are synchronized during data exchange. Raspberry 2 transmits a specific data sequence (1, 2, 3, 4) via a sending pin while monitoring a receiving pin for responses from Raspberry 1.
+
+Raspberry 1 listens for changes on the clock pin using event detection to maintain synchronization with Raspberry 2. It reads the transmitted data on its receiving pin, validating the sequence in order. Once Raspberry 1 detects the complete sequence, it responds back using its own sending pin, enabling secure two-way communication. This process ensures proper synchronization, data integrity, and reliable acknowledgment for establishing a secure connection. Proper GPIO setup and cleanup safeguard hardware resources, and threading on Raspberry 2 ensures uninterrupted clock signal generation for continuous operation.
 
