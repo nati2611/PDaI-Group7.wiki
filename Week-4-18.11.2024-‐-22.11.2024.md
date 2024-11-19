@@ -10,7 +10,7 @@ Created a python-script that detects when voltage is flowing or not by building 
 
 * UI
 The text you write gets saved as a file (in case transmitting files would be easier in the end) but it works not perfect yet.
-<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241118_filesave.png" alt="Filesave" width="400"/>
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241118_filesave.png" alt="Filesave" width="700"/>
 <img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241118_savedFile.png" alt="Saved file" width="300"/>
 
 ---------------------------------------------------
@@ -20,8 +20,8 @@ Now we have a start screen with which we can later initialize the connection of 
 The user can also leave the chat and get back to the start page.
 Now the input field for the chat also has input validation. Because we only considered letters A-Z and a-z and no special chars in the Huffman code, only this chars should be possible.
 
-<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241119_handshake_page.png" alt="handshake page" width="500"/>
-<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images//20241119_handshake_loading.png" alt="handshake loading page" width="500"/>
-<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images///20241119_leaveButton.png" alt="leave button" width="500"/>
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241119_handshake_page.png" alt="handshake page" width="700"/>
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images//20241119_handshake_loading.png" alt="handshake loading page" width="700"/>
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images///20241119_leaveButton.png" alt="leave button" width="700"/>
 
 
