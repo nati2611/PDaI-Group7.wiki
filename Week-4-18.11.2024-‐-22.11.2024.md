@@ -23,8 +23,9 @@ The user can also leave the chat and get back to the start page.
 Now the input field for the chat also has input validation. Because we only considered letters A-Z and a-z and no special chars in the Huffman code, only this chars should be possible.
 
 <img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241119_handshake_page.png" alt="handshake page" width="700"/>
-<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images//20241119_handshake_loading.png" alt="handshake loading page" width="700"/>
-<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images///20241119_leaveButton.png" alt="leave button" width="700"/>
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241119_handshake_loading.png" alt="handshake loading page" width="700"/>
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241119_leaveButton.png" alt="leave button" width="700"/>
+
 
 * Clocking in Raspberry Pi
 
@@ -33,3 +34,4 @@ The code establishes secure, synchronized, two-way communication between two Ras
 
 Raspberry 1 listens for changes on the clock pin using event detection to maintain synchronization with Raspberry 2. It reads the transmitted data on its receiving pin, validating the sequence in order. Once Raspberry 1 detects the complete sequence, it responds back using its own sending pin, enabling secure two-way communication. This process ensures proper synchronization, data integrity, and reliable acknowledgment for establishing a secure connection. Proper GPIO setup and cleanup safeguard hardware resources, and threading on Raspberry 2 ensures uninterrupted clock signal generation for continuous operation.
 
+<img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241119_clock_Hardware.png" alt="clock hardware" width="700"/>
