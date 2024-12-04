@@ -10,7 +10,7 @@ Michal updated the Raspberry Pi Python scripts, starting the integration process
 
 <img src="https://github.com/nati2611/PDaI-Group7/blob/main/images/20241202_235935.jpg" alt="Final circuit" width="700"/>
 
-
+-------------------
 ### 03.12.2024
 
 * Websocket
@@ -21,6 +21,7 @@ Made with node.js and some tutorials a realtime chat on the localhost is now pos
 
 <img src="https://github.com/nati2611/PDaI-Group7/blob/main/images//20241203_websocket_two_clients.png" alt="Websocket" width="900"/>
 
+-------------------
 
 ### 04.12.2024
 
